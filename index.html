@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¡Feliz Cumpleaños #16!</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<body>
+<!-- Contenedor de confeti -->
+<canvas id="confetti-canvas"></canvas>
+
+<!-- Globos decorativos de fondo -->
+<div class="balloons-bg">
+    <div class="balloon b1"></div>
+    <div class="balloon b2"></div>
+    <div class="balloon b3"></div>
+    <div class="balloon b4"></div>
+</div>
+
+<!-- Contenido principal -->
+<main class="container">
+    <h1 class="title">¡Feliz Cumpleaños Adri!</h1>
+
+    <!-- Globos con el número 16 -->
+    <div class="number-balloons">
+    <div class="num-balloon pink">
+        <span>1</span>
+        <div class="string"></div>
+</div>
+    <div class="num-balloon blue">
+        <span>6</span>
+        <div class="string"></div>
+    </div>
+    </div>
+
+    <p class="subtitle">Toca al gatito para ver tu sorpresa</p>
+
+    <!-- Imagen interactiva del payasito -->
+    <button class="clown-btn" id="clownBtn" aria-label="Abrir mensaje de cumpleaños">
+    <img src="gatocumpliañero.png" alt="Pe" class="gatocumpliañero.png">
+    </button>
+</main>
+
+<!-- Ventana emergente con tu mensaje -->
+<div class="modal-overlay" id="messageModal">
+    <div class="modal-card">
+    <button class="close-btn" id="closeModal" aria-label="Cerrar mensaje">&times;</button>
+    <h2>Para ti en tus 16 añitos 🎉</h2>
+    <!-- AQUÍ PUEDES CAMBIAR EL MENSAJE POR EL QUE TÚ QUIERAS -->
+    <p class="custom-message">
+        ¡Feliz cumpleaños Adri! , Hoy cumples un año mas de vida y quiero que sepas que espero que cumplas todas tus metas y sueños , que todos los deseos de tu corazon se cumplan y que sepas que eres una exelente persona , te quise hacer esta pagina para que supieras que aun estando lejos sigues siendo especial para mi , apesar de que fisicamente no te puedo dar algo espero y te guste este obsequio virtual jaja , que sigas cumpliendo mas añitos y de nuevo Feliz cumpleaños!!!!!
+    </p>
+    <div class="modal-footer">Con mucho cariño Miguel  ❤️</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
